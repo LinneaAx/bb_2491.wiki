@@ -14,3 +14,9 @@ re-writing the parser again, now to show only the first peptide match for each s
 
 # 7/1
 Changing the parser again to try and decode the TMTs. 
+
+# 8/1 
+Parsing results for graphs for the poster. Collecting results from the others to start making the poster in Inkscape. 
+
+# 9/1 
+Designing the poster and creating more illustrations. Writing up conclusions and introduction. 
